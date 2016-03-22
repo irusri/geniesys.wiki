@@ -1,1 +1,1 @@
-(GenIE-CMS)[https://geniecms.org]
+Copyright © 2016 GenIECMS.
